@@ -1,4 +1,3 @@
-// Observe completion metadata`
 const classroomTabs = new Map();
 const classroomPorts = new Map();
 const requestFilter = {
